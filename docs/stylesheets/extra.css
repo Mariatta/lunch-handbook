@@ -1,0 +1,136 @@
+/* ============================================================================
+   A warm, friendly look for non-technical readers.
+   Palette: terracotta + teal + cream ("school lunch", not "server manual").
+   ========================================================================== */
+
+/* --- Colours: light mode --------------------------------------------------- */
+[data-md-color-scheme="default"] {
+  --md-primary-fg-color:        #e76f51;   /* terracotta header */
+  --md-primary-fg-color--light: #f4a261;
+  --md-primary-fg-color--dark:  #c25437;
+  --md-accent-fg-color:         #2a9d8f;   /* teal links & hovers */
+
+  --md-default-bg-color:        #fffaf3;   /* soft cream page background */
+  --md-default-fg-color:        #3d3833;   /* warm near-black text */
+  --md-default-fg-color--light: #6b635a;
+  --md-typeset-a-color:         #c25437;   /* readable terracotta links */
+}
+
+/* --- Colours: dark mode ---------------------------------------------------- */
+[data-md-color-scheme="slate"] {
+  --md-primary-fg-color:        #2f2a26;
+  --md-primary-fg-color--dark:  #262220;
+  --md-accent-fg-color:         #f4a261;
+  --md-typeset-a-color:         #f4a261;
+}
+
+/* --- Typography: bigger, rounder, easier to read --------------------------- */
+.md-typeset {
+  font-size: 0.85rem;        /* up from Material's 0.8rem default */
+  line-height: 1.75;
+}
+
+.md-typeset h1,
+.md-typeset h2,
+.md-typeset h3 {
+  font-weight: 800;          /* Nunito's heavy weights are friendly, not harsh */
+  color: #7a3b25;
+  letter-spacing: -0.01em;
+}
+
+[data-md-color-scheme="slate"] .md-typeset h1,
+[data-md-color-scheme="slate"] .md-typeset h2,
+[data-md-color-scheme="slate"] .md-typeset h3 {
+  color: #f4a261;
+}
+
+.md-typeset h1 {
+  margin-bottom: 1.2em;
+}
+
+/* Hide the "¶" permalink symbol unless hovered — it reads as code clutter */
+.md-typeset .headerlink {
+  opacity: 0;
+  transition: opacity 0.2s;
+}
+.md-typeset h1:hover .headerlink,
+.md-typeset h2:hover .headerlink,
+.md-typeset h3:hover .headerlink,
+.md-typeset h4:hover .headerlink {
+  opacity: 1;
+}
+
+/* --- Header: warm gradient instead of a flat block ------------------------- */
+.md-header {
+  background-image: linear-gradient(120deg, #e76f51, #f4a261);
+  box-shadow: 0 2px 12px rgba(122, 59, 37, 0.18);
+}
+.md-header__title {
+  font-weight: 800;
+}
+
+[data-md-color-scheme="slate"] .md-header {
+  background-image: linear-gradient(120deg, #2f2a26, #4a3b32);
+}
+
+/* Rounded search box */
+.md-search__form {
+  border-radius: 1.2rem;
+}
+.md-search__form:hover {
+  background-color: rgba(255, 255, 255, 0.35);
+}
+
+/* --- Sidebar: pill-shaped highlight on the current page -------------------- */
+.md-nav__item .md-nav__link--active {
+  background-color: rgba(231, 111, 81, 0.12);
+  border-radius: 1rem;
+  padding: 0.2rem 0.6rem;
+  margin-left: -0.6rem;
+  font-weight: 700;
+}
+
+.md-nav__link {
+  transition: color 0.15s;
+}
+
+/* --- Call-out boxes: soft rounded cards instead of sharp code-style strips - */
+.md-typeset .admonition,
+.md-typeset details {
+  border: none;
+  border-radius: 0.8rem;
+  box-shadow: 0 2px 10px rgba(61, 56, 51, 0.08);
+  font-size: 0.78rem;
+}
+
+.md-typeset .admonition-title,
+.md-typeset summary {
+  border-radius: 0.8rem 0.8rem 0 0;
+  font-weight: 800;
+}
+
+/* --- Tables: rounded with gentle striping ---------------------------------- */
+.md-typeset table:not([class]) {
+  border-radius: 0.8rem;
+  overflow: hidden;
+  box-shadow: 0 2px 10px rgba(61, 56, 51, 0.08);
+  border: none;
+}
+
+.md-typeset table:not([class]) th {
+  background-color: #2a9d8f;
+  color: #ffffff;
+  font-weight: 800;
+}
+
+.md-typeset table:not([class]) tr:nth-child(even) {
+  background-color: rgba(42, 157, 143, 0.06);
+}
+
+/* --- Footer ---------------------------------------------------------------- */
+.md-footer {
+  background-color: #7a3b25;
+}
+.md-footer-meta {
+  background-color: #6a3320;
+}

@@ -1,0 +1,98 @@
+# --- Site identity -----------------------------------------------------------
+site_name: Hot Lunch Coordinator Handbook
+site_description: >-
+  A plain-language guide to running a school hot lunch program on the
+  Munch a Lunch platform. Written by a parent volunteer for the parents
+  who come next.
+site_url: https://mariatta.ca/lunch-handbook/
+
+# Lets the "edit this page" pencil work so the next coordinator can fix a
+# typo straight from the browser — GitHub opens the pull request for them.
+repo_url: https://github.com/mariatta/lunch-handbook
+edit_uri: edit/main/docs/
+
+# --- Look & feel -------------------------------------------------------------
+# Styled for a non-technical audience: warm colours, a rounded friendly font,
+# and softer shapes. The details live in docs/stylesheets/extra.css.
+theme:
+  name: material
+  icon:
+    logo: material/silverware-fork-knife   # little lunch icon in the header
+  font:
+    text: Nunito          # rounded, friendly — much less "developer docs"
+    code: Roboto Mono
+  features:
+    - navigation.sections   # show section groups expanded in the sidebar
+    - navigation.top        # back-to-top button
+    - content.action.edit   # the "edit this page" pencil
+    - content.code.copy     # one-click copy button on the message templates
+    - search.suggest
+    - search.highlight
+    - toc.integrate
+  palette:
+    # A light/dark toggle, free out of the box. "custom" hands the colour
+    # choices to extra.css so we can use a warmer palette than the built-ins.
+    - scheme: default
+      primary: custom
+      accent: custom
+      toggle:
+        icon: material/weather-night
+        name: Switch to dark mode
+    - scheme: slate
+      primary: custom
+      accent: custom
+      toggle:
+        icon: material/weather-sunny
+        name: Switch to light mode
+
+extra_css:
+  - stylesheets/extra.css
+
+# Shown in the footer of every page; doubles as the CC BY attribution target.
+copyright: >-
+  © <a href="https://mariatta.ca">Mariatta Wijaya</a> — licensed
+  <a href="https://creativecommons.org/licenses/by/4.0/">CC BY 4.0</a> ·
+  This site is intentionally ad-free, with no analytics and no cookies.
+
+# --- The reading order of the handbook --------------------------------------
+# This is the left-hand sidebar. Reorder / rename freely.
+nav:
+  - Welcome: index.md
+  - About the platform: the-platform.md
+  - The year, step by step:
+      - Start of the year: start-of-year.md
+      - Running a lunch date: running-a-lunch-date.md
+      - Printing the reports: reports.md
+      - End of the year: end-of-year.md
+  - Checklists:
+      - Start-up checklist: startup-checklist.md
+      - Per-date checklist: checklist.md
+  - Message templates: templates.md
+  - Good to know:
+      - Coordination & gotchas: coordination.md
+      - Tips & tools: tips.md
+      - For the next coordinator: handoff.md
+  - Contact: contact.md
+
+markdown_extensions:
+  - admonition          # the coloured "Note / Warning / Tip" call-out boxes
+  - pymdownx.details    # collapsible boxes
+  - pymdownx.tasklist:  # the [ ] checkboxes on the checklist page
+      custom_checkbox: true
+  - attr_list
+  - tables
+  - pymdownx.highlight    # wraps code blocks so the copy button can attach
+  - pymdownx.superfences  # robust fenced code blocks (needed for the copy button)
+  - toc:
+      permalink: true
+
+# Build-time hooks (plain Python, no extra dependencies).
+hooks:
+  # Stamps every page with the date the site was last built.
+  - hooks/last_updated.py
+
+plugins:
+  - search
+  # Self-hosts the Google Fonts at build time, so readers' browsers never
+  # talk to Google — keeps the site free of third-party requests entirely.
+  - privacy

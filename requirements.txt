@@ -1,0 +1,4 @@
+# Build dependencies for the handbook. Pinned so CI and Netlify builds match
+# what was used locally. Bump these deliberately when you want a newer theme.
+mkdocs-material==9.7.6
+pymdown-extensions==10.21.3

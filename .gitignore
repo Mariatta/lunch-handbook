@@ -1,0 +1,14 @@
+# Never commit the private handoff details
+/PRIVATE/
+
+# MkDocs build output
+/site/
+
+# Python / OS noise
+__pycache__/
+.DS_Store
+
+# Local tooling — not for the repo
+.venv/
+.cache/
+.idea/

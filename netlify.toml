@@ -1,0 +1,17 @@
+# Netlify is used for pull-request previews only — production lives on GitHub
+# Pages (see .github/workflows/ci.yml). After you connect this repo in the
+# Netlify UI, every PR gets its own Deploy Preview URL automatically.
+
+[build]
+  command = "pip install -r requirements.txt && mkdocs build"
+  publish = "site"
+
+[build.environment]
+  PYTHON_VERSION = "3.12"
+
+# Optional: keep Netlify focused on previews and skip building production from
+# main (GitHub Pages already does that). Remove this block if you'd rather have
+# a Netlify production URL too.
+[context.production]
+  command = "echo 'Production is served by GitHub Pages — skipping Netlify build.'"
+  publish = "site"
