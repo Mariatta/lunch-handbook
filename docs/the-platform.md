@@ -48,6 +48,8 @@ The sections you'll reach for most:
     transactional data** — orders, payments, reports, lunch dates, and menus.
     Not everything goes: parent accounts, suppliers, and lunch items carry
     forward to next year. But anything transactional you'll want later has to
-    be downloaded before then. This is covered in detail in
+    be downloaded before then. The platform is also **shut down from July 1 to
+    August 31** and returns in September, so there's no logging in over the
+    summer to catch up. This is covered in detail in
     **[End of the year](end-of-year.md)**; it's flagged here so it's on your
     radar from day one.
