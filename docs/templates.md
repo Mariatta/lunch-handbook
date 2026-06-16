@@ -89,6 +89,27 @@ Thanks,
 {{ your name }}
 ```
 
+## Parents — refund becomes a credit
+
+Linked from **[Running a lunch date → cancellations and changes](running-a-lunch-date.md#cancellations-and-changes)**.
+Send when a parent asks for a refund, so it's clear the money stays as
+Munch a Lunch credit rather than going back to their card. (How to enter the
+refund: the Munch a Lunch
+**[admin FAQ](https://munchdocs.com/docs/FAQs/admin-faqs/accounting#how-do-i-enter-a-refund-for-a-parent)**.)
+
+```text
+Hi {{ parent name }},
+
+I've processed the refund for {{ order / lunch date }}.
+
+I also wanted to let you know that the refund becomes a credit inside the
+Munch a Lunch system — it does not go back to your credit card. You can use
+the credit toward any future order in Munch a Lunch.
+
+Thank you,
+{{ your name }}
+```
+
 ## Parents — end-of-year thank-you
 
 Linked from **[End of the year → closing tasks](end-of-year.md#closing-tasks)**.
