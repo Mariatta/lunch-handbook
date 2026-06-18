@@ -139,6 +139,40 @@ Have a wonderful summer — we'll be back in September.
     the year went. The **[lunch dates tracker](downloads/hot-lunch-templates.xlsx)**
     has a **Volunteers** tab for exactly that.
 
+## Vendor — checking availability and the menu
+
+Linked from **[Start of the year → contact the vendor(s)](start-of-year.md#5-contact-the-vendors)**.
+Use this to reach out before a season — confirm the vendor can cover your date,
+and check their menu and prices are still current.
+
+```text
+Subject: Hot lunch at Eagle Mountain Middle — {{ month }} availability?
+
+Hi {{ vendor contact }},
+
+This is {{ your name }}. This year I'm helping run the hot lunch program at
+Eagle Mountain Middle School.
+
+Our school ordered from {{ vendor }} a few times last year, and it was well
+received by the students. Is {{ vendor }} available for our hot lunch in
+{{ month }}?
+
+Details:
+  - Hot lunch date: {{ e.g. Wednesday, January 21, 2026 }}
+  - We'll submit our order by: {{ one week ahead, e.g. January 14 }}
+  - Delivery: {{ date }} at {{ time, e.g. 11:00 a.m. }}, at Eagle Mountain
+    Middle School, Anmore
+
+Please let me know if this works for you.
+
+About the menu: I'm attaching the menu we have on file (from {{ month, year }}).
+Could you check it's still correct? If you have an updated menu or new prices,
+please send them over.
+
+Thank you,
+{{ your name }}
+```
+
 ## Vendor — sending the final orders
 
 Linked from **[Running a lunch date → send final orders to the vendor](running-a-lunch-date.md#wednesday-morning-send-final-orders-to-the-vendor)**.

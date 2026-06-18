@@ -61,6 +61,13 @@ The bins are **per division**, and everything ready by 11:30.
   many that bin needs, move on to bin two… then start over with the sprite,
   the lemonade, the chocolate milk, and so on.
 
+!!! tip "Bring extra drinks — and keep the leftovers"
+    Buy **a few extra drinks** beyond the order counts and bring them on lunch
+    day. Mistakes happen, and a spare can or two lets you fix a wrong or missing
+    drink on the spot. Unlike food, **leftover drinks don't go to waste — keep
+    them for a future lunch date.** They store fine, so they simply roll forward
+    to next time.
+
 ### How many people you need
 
 **At least 2–3 volunteers, and no more than 5.** Fewer than two and the
