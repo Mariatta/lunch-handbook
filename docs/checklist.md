@@ -14,7 +14,7 @@ One person can wear several hats.
 !!! tip "Grab a copy to fill in"
     Print the PDF, or copy the spreadsheet and keep one tab per date:
     **[PDF](downloads/lunch-date-checklist.pdf)** ·
-    **[Excel](downloads/lunch-date-checklist.xlsx)**.
+    **[Excel](downloads/hot-lunch-templates.xlsx)**.
 
 **Lunch date:** ………………  **Theme:** ………………  **Vendor:** ………………
 

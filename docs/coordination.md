@@ -41,7 +41,7 @@ ahead of time; see
 
 !!! tip "Keep a running log of who helped"
     Jot down who volunteered on each date as the year goes — the **Volunteers**
-    tab in the **[lunch dates tracker](downloads/lunch-dates-tracker.xlsx)** is
+    tab in the **[lunch dates tracker](downloads/hot-lunch-templates.xlsx)** is
     there for this. It costs nothing in the moment, and at year end it's your
     ready-made list for the **[thank-you message](templates.md#parents-end-of-year-thank-you)**.
 

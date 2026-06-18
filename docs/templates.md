@@ -57,7 +57,7 @@ Thanks,
 
 !!! tip "Building the date list is quick from your tracker"
     The dates, themes, and order-by deadlines are already in your
-    **[lunch dates tracker](downloads/lunch-dates-tracker.xlsx)** — copy them
+    **[lunch dates tracker](downloads/hot-lunch-templates.xlsx)** — copy them
     straight across.
 
 ## Parents — order reminder
@@ -115,7 +115,7 @@ Have a wonderful summer — we'll be back in September.
 
 !!! tip "Keep a volunteer log so you can name them here"
     Thanking volunteers by name is much easier if you've kept a running list as
-    the year went. The **[lunch dates tracker](downloads/lunch-dates-tracker.xlsx)**
+    the year went. The **[lunch dates tracker](downloads/hot-lunch-templates.xlsx)**
     has a **Volunteers** tab for exactly that.
 
 ## Vendor — sending the final orders

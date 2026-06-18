@@ -1,26 +1,31 @@
-e# Spreadsheet templates
+# Spreadsheet templates
 
-Every downloadable spreadsheet in the handbook, gathered in one place so you
-don't have to dig through the pages to find them. Each one is also linked from
-the section where it's used — this is just the shortcut.
+Everything lives in **one workbook** with a tab for each job, so you don't have
+to juggle separate files or dig through the pages to find them. Download it
+once, save your own (private) copy, and fill in the tabs as you go.
 
-!!! tip "How to use these"
-    Click **Excel** to download a copy, then save it to your own (private)
-    folder and fill it in. The checklists also come as a **PDF** if you'd
-    rather print and tick them off by hand.
+[⬇ Download the hot lunch workbook (Excel)](downloads/hot-lunch-templates.xlsx){ .md-button .md-button--primary }
 
-| Template | What it's for | Download |
-| --- | --- | --- |
-| **Lunch dates & vendors tracker** | Plan the year's schedule, and keep each vendor's contact details on the Vendors tab — the single source of truth that every schedule row pulls from. *(Keep private once it holds real contacts.)* | **[Excel](downloads/lunch-dates-tracker.xlsx)** |
-| **Menu price calculator** | Work out what to charge from the vendor's price and your markup (about 30%) **before** you enter prices in the platform. | **[Excel](downloads/menu-price-calculator.xlsx)** |
-| **Profit tracker** | Track revenue, cost, and profit per lunch date across the year. | **[Excel](downloads/profit-tracker.xlsx)** |
-| **Start-up checklist** | The once-a-year setup, as a tick-off sheet. | **[Excel](downloads/startup-checklist.xlsx)** · **[PDF](downloads/startup-checklist.pdf)** |
-| **Per-date checklist** | The repeatable checklist for each individual lunch date. | **[Excel](downloads/lunch-date-checklist.xlsx)** · **[PDF](downloads/lunch-date-checklist.pdf)** |
+!!! tip "How to use it"
+    Open the workbook and switch between the tabs along the bottom. Each tab is
+    described below and is also linked from the handbook section where it's
+    used. Prefer paper for the checklists? Grab the **PDF** versions instead.
 
-!!! warning "Keep filled-in trackers private"
-    Once a tracker holds real **vendor contacts** or anyone's personal info, it
-    stops being a blank template — keep it in a private, PAC-restricted folder,
-    not on this public site (see **[For the next coordinator](handoff.md)**).
+| Tab | What it's for |
+| --- | --- |
+| **Start-up checklist** | The once-a-year setup, as a tick-off sheet. *(Also as **[PDF](downloads/startup-checklist.pdf)**.)* |
+| **Lunch dates** | Plan the year's schedule — dates, themes, and the order-by deadlines (worked out for you). Each row pulls the vendor's contact straight from the Vendors tab. |
+| **Vendors** | Each vendor's contact details — the single source of truth the Lunch dates tab looks up. *(Keep private once it holds real contacts.)* |
+| **Menu pricing** | Work out what to charge from the vendor's price and your markup (about 30%) **before** you enter prices in the platform. |
+| **Profit tracker** | Track revenue, cost, and profit per lunch date across the year. |
+| **Volunteers** | A running log of who helped on each date — your ready-made thank-you list at year end. |
+| **Per-date checklist** | The repeatable checklist for each individual lunch date. *(Also as **[PDF](downloads/lunch-date-checklist.pdf)**.)* |
+
+!!! warning "Keep your filled-in copy private"
+    Once the workbook holds real **vendor contacts** or anyone's personal info,
+    it stops being a blank template — keep it in a private, PAC-restricted
+    folder, not on this public site (see
+    **[For the next coordinator](handoff.md)**).
 
 Looking for the wording to send to parents and vendors instead? That's on the
 **[Message templates](templates.md)** page.

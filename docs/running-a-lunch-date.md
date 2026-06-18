@@ -9,7 +9,7 @@ countdown to the lunch day so you always know what's next.
     — keep one copy per lunch date and tick things off, so nothing gets missed
     on a busy week. Grab it as
     **[PDF](downloads/lunch-date-checklist.pdf)** ·
-    **[Excel](downloads/lunch-date-checklist.xlsx)**.
+    **[Excel](downloads/hot-lunch-templates.xlsx)**.
 
 ## Two weeks before — announce to parents
 

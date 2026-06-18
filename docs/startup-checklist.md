@@ -13,17 +13,17 @@ person can wear several hats.
 !!! tip "Grab a copy to fill in"
     Print the PDF, or copy the spreadsheet:
     **[PDF](downloads/startup-checklist.pdf)** ·
-    **[Excel](downloads/startup-checklist.xlsx)**.
+    **[Excel](downloads/hot-lunch-templates.xlsx)**.
 
-!!! note "The trackers you'll fill in as you go"
-    Several steps below say "update your tracker." Those are the spreadsheets
-    from **[Tips & tools](tips.md)**:
+!!! note "The tabs you'll fill in as you go"
+    Several steps below say "update your tracker." That's the
+    **[hot lunch workbook](spreadsheets.md)** — one file with a tab for each
+    job. The ones you'll touch at start-up:
 
-    - **[Lunch dates & vendors tracker](downloads/lunch-dates-tracker.xlsx)**
-      — the schedule, plus a Vendors tab for each vendor's contact details
-      *(keep it private once it holds real contacts)*.
-    - **[Menu price calculator](downloads/menu-price-calculator.xlsx)** — the
-      vendor's prices and what you'll charge (about 30% more).
+    - The **Lunch dates** and **Vendors** tabs — the schedule, plus each
+      vendor's contact details *(keep it private once it holds real contacts)*.
+    - The **Menu pricing** tab — the vendor's prices and what you'll charge
+      (about 30% more).
 
 **School year:** ………………
 
@@ -33,14 +33,14 @@ person can wear several hats.
       (platform admin, vendor, volunteer, purchaser)
 - [ ] Gather the contact info of the people you'll rely on — school secretary,
       PAC chair, treasurer — and record it in your
-      **[tracker](downloads/lunch-dates-tracker.xlsx)** *(private)*
+      **[tracker](downloads/hot-lunch-templates.xlsx)** *(private)*
 - [ ] Ask the school secretary for **this year's teacher/division list** —
       you'll need it for Setup Classes, before any parent logs in
 
 ## Plan the year *(Coordinator team)*
 
 - [ ] Decide on the lunch dates, themes, and frequency, and record them in the
-      **[lunch dates tracker](downloads/lunch-dates-tracker.xlsx)**
+      **[lunch dates tracker](downloads/hot-lunch-templates.xlsx)**
 - [ ] Take the proposed dates and themes to the PAC; check for conflicts
       (field trips, pro-D days, concerts)
 
@@ -55,9 +55,9 @@ Repeat for every vendor:
 - [ ] Confirm **how they want to be paid** and the details (e.g. the e-transfer
       email address)
 - [ ] Update your
-      **[tracker](downloads/lunch-dates-tracker.xlsx)** (vendor contact and
+      **[tracker](downloads/hot-lunch-templates.xlsx)** (vendor contact and
       dates) and the
-      **[menu price calculator](downloads/menu-price-calculator.xlsx)** (menu
+      **[menu price calculator](downloads/hot-lunch-templates.xlsx)** (menu
       and prices)
 
 ## Set up Munch a Lunch *(Platform administrator)*
