@@ -57,7 +57,7 @@ Thanks,
 
 !!! tip "Building the date list is quick from your tracker"
     The dates, themes, and order-by deadlines are already in your
-    **[lunch dates tracker](downloads/lunch-dates-tracker.xlsx)** — copy them
+    **[lunch dates tracker](downloads/hot-lunch-templates.xlsx)** — copy them
     straight across.
 
 ## Parents — order reminder
@@ -89,6 +89,27 @@ Thanks,
 {{ your name }}
 ```
 
+## Parents — refund becomes a credit
+
+Linked from **[Running a lunch date → cancellations and changes](running-a-lunch-date.md#cancellations-and-changes)**.
+Send when a parent asks for a refund, so it's clear the money stays as
+Munch a Lunch credit rather than going back to their card. (How to enter the
+refund: the Munch a Lunch
+**[admin FAQ](https://munchdocs.com/docs/FAQs/admin-faqs/accounting#how-do-i-enter-a-refund-for-a-parent)**.)
+
+```text
+Hi {{ parent name }},
+
+I've processed the refund for {{ order / lunch date }}.
+
+I also wanted to let you know that the refund becomes a credit inside the
+Munch a Lunch system — it does not go back to your credit card. You can use
+the credit toward any future order in Munch a Lunch.
+
+Thank you,
+{{ your name }}
+```
+
 ## Parents — end-of-year thank-you
 
 Linked from **[End of the year → closing tasks](end-of-year.md#closing-tasks)**.
@@ -115,8 +136,42 @@ Have a wonderful summer — we'll be back in September.
 
 !!! tip "Keep a volunteer log so you can name them here"
     Thanking volunteers by name is much easier if you've kept a running list as
-    the year went. The **[lunch dates tracker](downloads/lunch-dates-tracker.xlsx)**
+    the year went. The **[lunch dates tracker](downloads/hot-lunch-templates.xlsx)**
     has a **Volunteers** tab for exactly that.
+
+## Vendor — checking availability and the menu
+
+Linked from **[Start of the year → contact the vendor(s)](start-of-year.md#5-contact-the-vendors)**.
+Use this to reach out before a season — confirm the vendor can cover your date,
+and check their menu and prices are still current.
+
+```text
+Subject: Hot lunch at Eagle Mountain Middle — {{ month }} availability?
+
+Hi {{ vendor contact }},
+
+This is {{ your name }}. This year I'm helping run the hot lunch program at
+Eagle Mountain Middle School.
+
+Our school ordered from {{ vendor }} a few times last year, and it was well
+received by the students. Is {{ vendor }} available for our hot lunch in
+{{ month }}?
+
+Details:
+  - Hot lunch date: {{ e.g. Wednesday, January 21, 2026 }}
+  - We'll submit our order by: {{ one week ahead, e.g. January 14 }}
+  - Delivery: {{ date }} at {{ time, e.g. 11:00 a.m. }}, at Eagle Mountain
+    Middle School, Anmore
+
+Please let me know if this works for you.
+
+About the menu: I'm attaching the menu we have on file (from {{ month, year }}).
+Could you check it's still correct? If you have an updated menu or new prices,
+please send them over.
+
+Thank you,
+{{ your name }}
+```
 
 ## Vendor — sending the final orders
 

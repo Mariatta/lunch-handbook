@@ -9,6 +9,11 @@ skip.**
     it's gone. **Export and save it before then.** Put a reminder in your
     calendar for mid-June so this never sneaks up on you.
 
+    The platform is also **shut down from July 1 to August 31** — it's
+    completely unavailable over the summer and comes back in **September** for
+    the new year. You **cannot log in to grab anything during that window**, so
+    everything you'll want must be exported **before July 1.**
+
 !!! info "Follow the official year-end checklist"
     Munch a Lunch publishes its own
     **[year-end procedures](https://munchdocs.com/docs/year-end/)**, updated

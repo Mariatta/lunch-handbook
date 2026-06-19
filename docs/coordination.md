@@ -41,7 +41,7 @@ ahead of time; see
 
 !!! tip "Keep a running log of who helped"
     Jot down who volunteered on each date as the year goes — the **Volunteers**
-    tab in the **[lunch dates tracker](downloads/lunch-dates-tracker.xlsx)** is
+    tab in the **[lunch dates tracker](downloads/hot-lunch-templates.xlsx)** is
     there for this. It costs nothing in the moment, and at year end it's your
     ready-made list for the **[thank-you message](templates.md#parents-end-of-year-thank-you)**.
 
@@ -60,6 +60,13 @@ The bins are **per division**, and everything ready by 11:30.
   **by drink, then by division**: take the coke, go to bin one, count out how
   many that bin needs, move on to bin two… then start over with the sprite,
   the lemonade, the chocolate milk, and so on.
+
+!!! tip "Bring extra drinks — and keep the leftovers"
+    Buy **a few extra drinks** beyond the order counts and bring them on lunch
+    day. Mistakes happen, and a spare can or two lets you fix a wrong or missing
+    drink on the spot. Unlike food, **leftover drinks don't go to waste — keep
+    them for a future lunch date.** They store fine, so they simply roll forward
+    to next time.
 
 ### How many people you need
 

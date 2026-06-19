@@ -253,7 +253,7 @@ When setting the price of each item, our school typically charges about
 **30% more than what the vendor actually charges** us — that margin is what
 becomes the program's profit. Work out the prices *before* you enter them into the
 platform; there's a small spreadsheet that does the math for you:
-**[Excel](downloads/menu-price-calculator.xlsx)** — one row per menu item, with
+**[Excel](downloads/hot-lunch-templates.xlsx)** — one row per menu item, with
 a formula that calculates what to charge from the vendor's price and your
 markup (see **[Tips & tools](tips.md)**).
 

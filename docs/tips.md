@@ -16,7 +16,7 @@ announce (2 weeks before), the parent deadline (the Tuesday), when orders
 close and go to the vendor (the Wednesday), when the office needs the reports.
 
 Download the example and replace the rows with your real dates:
-**[Excel](downloads/lunch-dates-tracker.xlsx)**.
+**[Excel](downloads/hot-lunch-templates.xlsx)**.
 
 !!! note "The Excel version does the busywork for you"
     The Excel file has **three tabs**: a **Vendors** tab where each vendor's
@@ -55,7 +55,7 @@ profit report), the vendor invoice, and what you actually spent on drinks and
 extras (from your receipts).
 
 Download the example — the Notes column is where the bulk-buy explanations
-go: **[Excel](downloads/profit-tracker.xlsx)**.
+go: **[Excel](downloads/hot-lunch-templates.xlsx)**.
 
 !!! note "A shared folder: recommended — with eyes open"
     Honest history: we tried a shared Google Drive folder, and it didn't
@@ -79,7 +79,7 @@ in when you get each vendor's menu, before loading prices into the platform
 (see **[Load the menu](start-of-year.md)**).
 
 Download the example:
-**[Excel](downloads/menu-price-calculator.xlsx)**.
+**[Excel](downloads/hot-lunch-templates.xlsx)**.
 
 ### 4. The checklists
 
@@ -87,11 +87,11 @@ Two ready-made checklists, each also a page in this handbook:
 
 - **[Start-up checklist](startup-checklist.md)** — the once-a-year setup.
   **[PDF](downloads/startup-checklist.pdf)** ·
-  **[Excel](downloads/startup-checklist.xlsx)**.
+  **[Excel](downloads/hot-lunch-templates.xlsx)**.
 - **[Per-date checklist](checklist.md)** — every step of running a single
   lunch date; keep one copy per date.
   **[PDF](downloads/lunch-date-checklist.pdf)** ·
-  **[Excel](downloads/lunch-date-checklist.xlsx)**.
+  **[Excel](downloads/hot-lunch-templates.xlsx)**.
 
 ### 5. Vendor contacts — private!
 

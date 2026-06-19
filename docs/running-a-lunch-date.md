@@ -9,7 +9,7 @@ countdown to the lunch day so you always know what's next.
     — keep one copy per lunch date and tick things off, so nothing gets missed
     on a busy week. Grab it as
     **[PDF](downloads/lunch-date-checklist.pdf)** ·
-    **[Excel](downloads/lunch-date-checklist.xlsx)**.
+    **[Excel](downloads/hot-lunch-templates.xlsx)**.
 
 ## Two weeks before — announce to parents
 
@@ -65,6 +65,17 @@ knowing:
   them within reason. When a child is home sick, some parents simply tell us
   to give the lunch to others — and some come to the school to pick it up
   themselves.
+
+!!! tip "Tell the parent: a refund is credit, not money back to their card"
+    However it's recorded — a cancellation, or a refund you enter manually —
+    the money becomes **credit inside Munch a Lunch**, not a refund to the
+    parent's credit card. Whenever a parent asks for a refund, **say so up
+    front** so there's no surprise; they can spend the credit on any future
+    order. There's ready-to-send wording on the
+    **[Message templates](templates.md#parents-refund-becomes-a-credit)** page.
+
+    To enter a manual refund, follow the Munch a Lunch how-to:
+    **[How do I enter a refund for a parent?](https://munchdocs.com/docs/FAQs/admin-faqs/accounting#how-do-i-enter-a-refund-for-a-parent)**
 
 How do you confirm the window has actually closed? Look at it the way a
 parent would: once ordering is closed, the lunch date simply **no longer
