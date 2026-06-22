@@ -126,8 +126,8 @@ year. It's all under **Admin → Settings**, in this order:
    **[Tell parents how to sign up](#7-tell-parents-how-to-sign-up)**).
 3. **Admin → Settings → Setup Grades**.
 
-!!! note "📷 Screenshot coming soon"
-    A screenshot of each **Admin → Settings** screen will go here.
+![Admin menu open on Settings, showing School Settings, Setup Classes (step 1 of 2), and Setup Grades (step 2 of 2).](images/admin-settings.png)
+*Admin → Settings is where the school-wide settings, classes, and grades live.*
 
 !!! tip "While you're in School Settings: the \"Contact Us\" button"
     The **Contact for Parents** tab in School Settings controls where the
@@ -175,8 +175,8 @@ meetings — or at minimum sends updates. At the start of the year, **propose
 the lunch dates and themes** at a PAC meeting, and make sure they don't
 conflict with other school events — field trips, concerts, and the like.
 
-!!! note "📷 Screenshot coming soon"
-    A screenshot of where you enter the dates in Munch a Lunch will go here.
+![Admin → Lunch Setup menu listing the nine numbered steps, with 3. Lunch Dates among them.](images/admin-lunch-dates.png)
+*The calendar of dates is entered under **Admin → Lunch Setup → 3. Lunch Dates**.*
 
 !!! tip "Announce many dates at once, not one by one"
     Parents usually order **all the available dates** in one sitting. Announce
@@ -257,11 +257,10 @@ platform; there's a small spreadsheet that does the math for you:
 a formula that calculates what to charge from the vendor's price and your
 markup (see **[Tips & tools](tips.md)**).
 
-!!! note "📷 Screenshot coming soon"
-    A screenshot of each **Lunch Setup** step will go here, along with the
-    things that are easy to get wrong along the way — e.g. forgetting to
-    publish, the wrong tax setting, or copying last year's prices without
-    checking.
+![Admin → Lunch Setup menu showing steps 1 to 9: Lunch Sessions, Themes, Dates, Suppliers, Food Items, Items Sorting, Toppings, Menus, and Open/Close.](images/admin-lunch-dates.png)
+*Admin → Lunch Setup walks you through steps 1–9 in order. Watch the usual
+slip-ups: forgetting to publish (step 9, **Lunch Open/Close**), the wrong tax
+setting, or copying last year's prices without checking.*
 
 !!! tip "Reuse last year's menu"
     Last year's menu **can** be reused — the menu items carry forward, so you
