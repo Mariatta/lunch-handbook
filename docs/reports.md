@@ -12,6 +12,15 @@ The platform administrator produces all of these from one starting point:
 
 From there, work through three tabs.
 
+![Admin → Reports menu listing Weekly Lunch Reports, Session Lunch Reports, and more.](images/admin-reports.png)
+*The **Reports** menu — **Weekly Lunch Reports** is the starting point for the per-date reports.*
+
+![Weekly Lunch Reports screen with Select Session, Select Lunch Date, and Select Supplier dropdowns.](images/admin-weekly-reports.png)
+*First choose the session, the lunch date, and the supplier.*
+
+![Weekly Lunch Reports showing the report category buttons: Class Distribution, Sales, Supplier, Label, and Misc Reports.](images/admin-weekly-reports-all-tabs.png)
+*Then click into each category. The three you need are **Class Distribution**, **Supplier**, and **Label Reports**.*
+
 ### 1. Class Distribution Reports tab — print once
 
 - Under **Student Reports**: **Class – By Student (all suppliers)**
@@ -21,6 +30,9 @@ From there, work through three tabs.
 
 These two reports go to the **school office** — ask them to print **two
 copies**. These are the printouts that go out with the bins on lunch day.
+
+![Class Distribution Reports tab with Student Reports and Bin Reports columns.](images/class-distribution-reports.png)
+*The Class Distribution Reports tab — **Class – By Student** and **Bin Summary** both already cover all suppliers.*
 
 !!! note "Platform quirk: this tab repeats under every vendor"
     The Class Distribution Reports tab appears under each vendor you select —
@@ -35,6 +47,9 @@ copies**. These are the printouts that go out with the bins on lunch day.
 These are what you email the vendor with the final orders (see
 **[Running a lunch date](running-a-lunch-date.md)**).
 
+![Supplier Reports tab with Work Order with 'Menu' Costs and Vendor Summary circled.](images/supplier-reports.png)
+*Supplier Reports — **Work Order with 'Menu' Costs** and **Vendor Summary** are the two to send the vendor.*
+
 ### 3. Label Reports tab — repeat for each vendor
 
 - Scroll down to **Most Popular: by Div > Food** and pick
@@ -44,6 +59,12 @@ These are what you email the vendor with the final orders (see
     Strangely, this tab lists the *less* popular label options first. Scroll
     down to the **Most Popular** group; don't settle for what's at the top.
 
+![Top of the Label Reports tab, warning that the older printer options are listed first.](images/label-reports-top-scrolldown.png)
+*The top of the Label Reports tab shows the older options first — scroll past them.*
+
+![Label Reports Most Popular section with 8160 By Div, Food, Stu highlighted.](images/label-report-most-popular.png)
+*In the **Most Popular** group, pick **8160 By Div, Food, Stu**.*
+
 So for a lunch date with two vendors: tabs 2 and 3 are done **twice** (once
 per vendor), tab 1 just once.
 
@@ -51,6 +72,9 @@ per vendor), tab 1 just once.
 
 **Reports → Session Lunch Reports → Volunteer report** — export as PDF or
 CSV, and pass it to whoever coordinates the volunteers.
+
+![Session Lunch Reports showing the Volunteer Report button and a Volunteer List CSV option.](images/session-report-volunteer.png)
+*Session Lunch Reports → **Volunteer Report** (or **Volunteer List as CSV**).*
 
 ## The profit report, monthly
 
@@ -60,10 +84,9 @@ once a month** (see **[Coordination & gotchas](coordination.md)**). The same
 screen has a CSV version — **"Download SUMMARY 'Profit' CSV (By DATE > by
 SUPPLIER)"** — for importing into Excel or other financial tools.
 
-!!! note "📷 Screenshot coming soon"
-    Screenshots of each report screen above will go here, along with the
-    print/export settings that come out right (page size, one class per
-    page, and so on).
+![Session Lunch Reports screen with the Profit Reports section and its CSV options.](images/session-lunch-reports-all.png)
+*Session Lunch Reports → **Profit Reports** → **Profit By Date (Summary)**; the
+SUMMARY 'Profit' CSV is on the same screen.*
 
 !!! tip "Save a PDF, not just paper"
     Keep a PDF copy of every report, per date. You're downloading them
